@@ -1,11 +1,32 @@
+# Python environment
 .venv/
 __pycache__/
 *.py[cod]
+*.egg-info/
+.pytest_cache/
+build/
+dist/
+
+# Jupyter
 .ipynb_checkpoints/
-.vscode/*.log
-outputs/**
-!outputs/quick/.gitkeep
-!outputs/paper/.gitkeep
-backups/**
+
+# IDE
+.vscode/
+
+# Environment variables and secrets
+.env
+.env.*
+
+# Datasets and generated data
+data/raw/*
+!data/raw/.gitkeep
+data/processed/*
+!data/processed/.gitkeep
+
+# Experiment outputs: keep documentation only
+outputs/*
+!outputs/README.md
+
+# Local backups
+backups/*
 !backups/.gitkeep
-data/raw/*.csv
